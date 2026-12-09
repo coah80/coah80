@@ -23,9 +23,9 @@
 | [**frametube**](https://github.com/coah80/frametube) | youtube's tv app as a flat app for the steam frame, contr... | JavaScript | 14 | 1 |
 | [**ttsmodachi**](https://github.com/coah80/ttsmodachi) | Self-hostable Discord Tomodachi Life TTS bot using Talkmo... | Python | 13 | 3 |
 | [**questcraft-visor-releases**](https://github.com/coah80/questcraft-visor-releases) | questcraft but with visor | Unknown | 8 | 1 |
+| [**roblocraft**](https://github.com/coah80/roblocraft) | Roblox in Minecraft 1.21.1 (Fabric) | Java | 7 | 0 |
 | [**youtube-mcp**](https://github.com/coah80/youtube-mcp) | Give any AI the ability to watch YouTube videos. Dense fr... | TypeScript | 7 | 2 |
 | [**slop-docs**](https://github.com/coah80/slop-docs) | Documentation for Minecraft Legacy Console Edition source... | JavaScript | 7 | 1 |
-| [**roblocraft**](https://github.com/coah80/roblocraft) | Roblox in Minecraft 1.21.1 (Fabric) | Java | 6 | 0 |
 <!-- TOP_REPOS_END -->
 
 ---
