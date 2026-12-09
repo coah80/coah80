@@ -25,7 +25,7 @@
 | [**questcraft-visor-releases**](https://github.com/coah80/questcraft-visor-releases) | questcraft but with visor | Unknown | 8 | 1 |
 | [**youtube-mcp**](https://github.com/coah80/youtube-mcp) | Give any AI the ability to watch YouTube videos. Dense fr... | TypeScript | 7 | 2 |
 | [**slop-docs**](https://github.com/coah80/slop-docs) | Documentation for Minecraft Legacy Console Edition source... | JavaScript | 7 | 1 |
-| [**roblocraft**](https://github.com/coah80/roblocraft) | Roblox in Minecraft 1.21.1 (Fabric) | Java | 5 | 0 |
+| [**roblocraft**](https://github.com/coah80/roblocraft) | Roblox in Minecraft 1.21.1 (Fabric) | Java | 6 | 0 |
 <!-- TOP_REPOS_END -->
 
 ---
